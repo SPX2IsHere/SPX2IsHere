@@ -274,18 +274,18 @@
 
 <details>
       <summary> Relationships: </summary>
-<details> <summary> wifes </summary> </details>
+         <summary> wifes </summary>
  
-[Yushie](https://github.com/yyushie?tab=followers) 077
+ [Yushie](https://github.com/yyushie?tab=followers) 077
 
-<details> <summary> husbands </summary> </details>
+  <summary> husbands </summary>
 
 
-<details> <summary> childrens </summary> </details>
+ <summary> childrens </summary>
 
 [Oliver](https://github.com/Oxlivervet) [Ashley](https://github.com/Csy-Ashen) [Marion](https://github.com/H0llowStrings) [Masker](https://github.com/DoctorHarvergale) [Chris](https://github.com/ChrisLumine022) Mixi Yana Roby Holly
 
-<details> <summary> oomfies </summary> </details>
+ <summary> oomfies </summary> 
 
 Jaden [Marple](https://github.com/THENIGHTOF75) [Snvffy](https://github.com/snvffyisntcool) [Teahue](https://github.com/Teatimehue) [Meddy](https://github.com/medkittys) [Shadow](https://github.com/deadfrequencyy) [null](https://github.com/driedfishhlab) [Wifies](https://github.com/odyssial) [Nyankit](https://github.com/nyankit) [Ember](https://github.com/Iiquidsmooth)
 
